@@ -65,7 +65,7 @@ More in my profile!
 
 ## 📈 GitHub Stats
 <p align="center">
-  ![Top Langs](https://github-readme-stats.vercel.app/api/top-langs/?username=SJopez&layout=compact&theme=nightowl)
+  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=SJopez&layout=compact&theme=nightowl" alt="Top Langs" />
 </p>
 
 ---
