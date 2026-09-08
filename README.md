@@ -65,7 +65,7 @@ More in my profile!
 
 ## 📈 GitHub Stats
 <p align="center">
-  [![esejota's GitHub stats](https://github-stats-extended.vercel.app/api?username=SJopez)](https://github.com/stats-organization/github-stats-extended)
+  <img src="https://github-stats-extended.vercel.app/api/top-langs/?username=SJopez&layout=compact&theme=nightowl" alt="Top Langs" />
 </p>
 
 ---
