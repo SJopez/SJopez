@@ -11,8 +11,8 @@
 ## ❔ Who is **Sergio**?
 *🍃 First name keep, last name trying*
 
-I'm a **Computer Science student** at the **University of Havana**.
-I'm passionate about **competitive programming** and **web development**, always looking for new challenges and opportunities to learn and grow.
+I'm a **Second-year Computer Science student** at the **University of Havana**.
+I'm passionate about **competitive programming** and **development**, always looking for new challenges and opportunities to learn and grow.
 
 ## 💻 Interests
 
