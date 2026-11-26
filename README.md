@@ -36,33 +36,6 @@ I'm passionate about **competitive programming** and **development**, always loo
   <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/vitejs/vitejs-original.svg" title="Vite" alt="Vite" width="45" height="45"/>
 </p>
 
-## 🚀 Top repositories
-
-<table>
-  <tr>
-    <td>🌪️</td>
-    <td><a href="https://github.com/SJopez/Chaos-Viewer">Chaos-Viewer</a></td>
-  </tr>
-  <tr>
-    <td>🧟</td>
-    <td><a href="https://github.com/sergio060422/Event-Manager-Apocalipsis">Apocalypse-Event-Manager</a></td>
-  </tr>
-  <tr>
-    <td>⚡</td>
-    <td><a href="https://github.com/sergio060422/Pokedex">Pokedex</a></td>
-  </tr>
-  <tr>
-    <td>🎮</td>
-    <td><a href="https://github.com/sergio060422/Minecraft-Labyrinth-Game">Minecraft-Labyrinth-Game</a></td>
-  </tr>
-  <tr>
-    <td>⚗️</td>
-    <td><a href="https://github.com/sergio060422/Element-Word-Splitter">Element-Word-Splitter</a></td>
-  </tr>
-</table>
-
-More in my profile!
-
 ## 📈 GitHub Stats
 <p align="center">
   <img src="https://github-stats-extended.vercel.app/api/top-langs/?username=SJopez&layout=compact&theme=nightowl" alt="Top Langs" />
